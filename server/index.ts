@@ -7,7 +7,15 @@ import statusRouter from "./routes/status";
 import sttTokenRouter from "./routes/sttToken";
 import ttsRouter from "./routes/tts";
 
-dotenv.config({ path: path.resolve(process.cwd(), ".env") });
+const candidateEnvPaths = [
+  path.resolve(process.cwd(), ".env"),
+  path.resolve(__dirname, "../.env"),
+  path.resolve(__dirname, "../../../.env")
+];
+const envPath = candidateEnvPaths.find((p) => fs.existsSync(p));
+if (envPath) {
+  dotenv.config({ path: envPath });
+}
 
 const app = express();
 const PORT = Number(process.env.PORT || 3000);
