@@ -1,0 +1,12 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+server/dist
+.env
+.env.local
+.git
+docs
+irctc screens
+saarthi-docs-pack.zip
+Saarthi_Walkthrough_Script.pdf

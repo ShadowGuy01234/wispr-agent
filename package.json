@@ -10,6 +10,7 @@
     "test:engine": "npx --prefix server tsx --tsconfig client/tsconfig.json client/src/engine/__tests__/engine.test.ts"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "concurrently": "^9.1.0"
   }
 }
