@@ -1,0 +1,15 @@
+{
+  "name": "saarthi-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saarthi - Voice-first accessible train ticket booking assistant prototype for blind and low-vision travelers in India",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client && npm run build --prefix server",
+    "start": "node server/dist/server/index.js",
+    "test:engine": "npx --prefix server tsx --tsconfig client/tsconfig.json client/src/engine/__tests__/engine.test.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
